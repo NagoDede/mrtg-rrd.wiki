@@ -28,16 +28,16 @@ For the non expert, here a summary:
 * Active the cgi support in Apache
  sudo a2enmod cgi
 * Configure the virtualhost by adding this lines (if you don't have it before)
-`#CGI script support, required by MRTG as we use the rrdtool we need to execute the mrtg-rrd cgi
 
-ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
-<Directory /usr/lib/cgi-bin>
-       AllowOverride None
-       Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
-       Order allow,deny
-       Allow from all
-       Require all granted
-</Directory>`
+`#CGI script support, required by MRTG as we use the rrdtool we need to execute the mrtg-rrd cgi`
+`ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/`
+`<Directory /usr/lib/cgi-bin>`
+`       AllowOverride None`
+`       Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch`
+`       Order allow,deny`
+`       Allow from all`
+`       Require all granted`
+`</Directory>`
 
 For the MRTG installation and configuration, you could refer to the MRTG website [https://www.fi.muni.cz/~kas/mrtg-rrd/](https://www.fi.muni.cz/~kas/mrtg-rrd/)
 
