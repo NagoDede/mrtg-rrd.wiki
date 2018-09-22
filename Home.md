@@ -1,10 +1,11 @@
 This MRTG-rrd version is an update of the old MRTG-rrd script (official website is [https://www.fi.muni.cz/~kas/mrtg-rrd/](https://www.fi.muni.cz/~kas/mrtg-rrd/))
+
 The intent of this version is to solve the problems linked to the Perl update. Modification are based on the [https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=799097](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=799097) discussion.
 
 It also tries to update the script to an updated version.
 
 # Origin
-I use this script to present some indicators for a Raspberry Pi. As the standalone MRTG will use intensive cpu each time the script is called by the cron task, I elect to use the rrdtool and the mrtg-rrd script.
+I use this script to present some indicators for a Raspberry Pi. As the standalone MRTG will use intensively the cpu each time the script is called by the cron task, I elect to use the rrdtool and the mrtg-rrd script.
 
 Like several MRTG scripts, it is an old code and of course not functional directly with the current Perl version.
 After some searches, I identified the Debian discussion and correct the problems. Now, mrtg-rrd script is available and functional.
