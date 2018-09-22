@@ -29,6 +29,7 @@ For the non expert, here a summary:
  sudo a2enmod cgi
 * Configure the virtualhost by adding this lines (if you don't have it before)
 `#CGI script support, required by MRTG as we use the rrdtool we need to execute the mrtg-rrd cgi
+
 ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
 <Directory /usr/lib/cgi-bin>
        AllowOverride None
